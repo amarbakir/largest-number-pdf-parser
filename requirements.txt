@@ -1,0 +1,6 @@
+pdfplumber>=0.11.0
+camelot-py[cv]>=0.11.0
+tabula-py>=2.8.2
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+pandas>=2.0.0
